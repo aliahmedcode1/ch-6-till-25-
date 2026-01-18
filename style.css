@@ -1,0 +1,15 @@
+:root { --main: #4f46e5; --bg: #0f172a; --panel: #1e293b; --text: #f8fafc; }
+body { margin: 0; font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); }
+.navbar { background: #111827; padding: 15px 5%; border-bottom: 2px solid var(--main); display: flex; align-items: center; gap: 20px; }
+.container { padding: 40px; }
+.chapter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.card { background: var(--panel); padding: 30px; border-radius: 12px; border: 1px solid #334155; cursor: pointer; transition: 0.3s; }
+.card:hover { border-color: var(--main); transform: translateY(-5px); }
+.layout { display: flex; height: calc(100vh - 80px); }
+.sidebar { width: 300px; background: var(--panel); border-right: 1px solid #334155; padding: 20px; }
+.sidebar-item { padding: 15px; background: #334155; margin-bottom: 10px; border-radius: 8px; cursor: pointer; }
+.sidebar-item:hover { background: var(--main); }
+.content { flex: 1; padding: 40px; }
+.terminal-box { background: #000; color: #4ade80; padding: 25px; border-radius: 10px; min-height: 250px; font-family: 'Fira Code', monospace; white-space: pre-wrap; border: 1px solid #334155; }
+.run-btn { background: var(--main); color: white; border: none; padding: 12px 35px; border-radius: 8px; cursor: pointer; margin-top: 20px; font-weight: bold; }
+.back-link { color: white; text-decoration: none; font-weight: bold; }
